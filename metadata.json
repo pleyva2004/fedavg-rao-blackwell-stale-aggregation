@@ -1,0 +1,9 @@
+{
+  "slug": "fedavg-rao-blackwell-stale-aggregation",
+  "title": "Rao-Blackwellized aggregation: condition the partial-participation estimator on stale full-client state",
+  "parent_arxiv": "1602.05629",
+  "lens": "Estimation theory & variance reduction",
+  "kind": "experimental",
+  "started": "2026-06-26",
+  "github_url": "https://github.com/pleyva2004/fedavg-rao-blackwell-stale-aggregation"
+}
